@@ -1,4 +1,6 @@
-# PyroBot Wiki
+### PyroBot Wiki
+
+----
 * [Home](Home)
 * [Setup](Setup)
 * [Updating](Updating)
